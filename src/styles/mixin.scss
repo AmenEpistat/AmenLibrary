@@ -1,10 +1,10 @@
-@include base-list {
+@mixin base-list {
   padding: 0;
   margin: 0;
   list-style: none;
 }
 
-@include base-link($link-color) {
+@mixin base-link($link-color) {
   color: $link-color;
   text-decoration: none;
 }
